@@ -24,6 +24,7 @@ export type Database = {
           updated_at: string
           user_info: Json | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -65,6 +66,7 @@ export type Database = {
           question_pt: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           answer_en: string
           answer_pt: string
@@ -106,6 +108,7 @@ export type Database = {
           status: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           company?: string | null
           conversation?: Json | null
@@ -161,6 +164,7 @@ export type Database = {
           tier_key: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description_en?: string | null
@@ -205,6 +209,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           bio?: string | null
@@ -231,21 +236,22 @@ export type Database = {
           key: string
           updated_at: string
           updated_by: string | null
-          value: Json
+          value: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           id?: string
           key: string
           updated_at?: string
           updated_by?: string | null
-          value?: Json
+          value?: NonNullable<Json>
         }
         Update: {
           id?: string
           key?: string
           updated_at?: string
           updated_by?: string | null
-          value?: Json
+          value?: NonNullable<Json>
         }
         Relationships: []
       }
@@ -256,6 +262,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
