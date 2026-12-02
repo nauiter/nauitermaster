@@ -1,6 +1,10 @@
 import { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 
+// 1x1 transparent GIF: keeps a valid src until the real image enters the viewport,
+// so audits don't report empty-src images as broken.
+const PLACEHOLDER_SRC = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+
 interface LazyImageProps {
   src: string;
   alt: string;
@@ -69,7 +73,7 @@ export const LazyImage = ({
       {/* Actual Image */}
       <motion.img
         ref={imgRef}
-        src={isInView ? src : undefined}
+        src={isInView ? src : PLACEHOLDER_SRC}
         alt={alt}
         loading={effectiveLoading}
         fetchPriority={priority ? "high" : "low"}
@@ -78,7 +82,7 @@ export const LazyImage = ({
         initial={{ opacity: 0, scale: 1.1 }}
         animate={{ opacity: isLoaded ? 1 : 0, scale: isLoaded ? 1 : 1.1 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
-        onLoad={() => setIsLoaded(true)}
+        onLoad={(e) => { if (e.currentTarget.getAttribute("src") !== PLACEHOLDER_SRC) setIsLoaded(true); }}
         style={{
           willChange: 'opacity, transform',
           transform: 'translateZ(0)',
