@@ -25,7 +25,7 @@ export const PROJECT_URLS = {
   CHAOS_ORACLE: 'https://oraculodocaos.com.br',
   AVALIA_MACAPA: 'https://avaliamacapa.com.br',
   QA_MASTER: 'https://audit-ace-77.lovable.app',
-  NYET_FUTURE: 'https://www.youtube.com/@nyetfuture',
+  NYET_FUTURE: 'https://nyetfuture.com',
 
 
 } as const;

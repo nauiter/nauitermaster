@@ -137,7 +137,7 @@ const Index = ({ forcedLanguage }: IndexProps) => {
             type: t.ecosystem.projects.nyetFuture.type,
             color: "from-red-600 to-violet-500",
             image: nyetFuture,
-            url: "https://www.youtube.com/@nyetfuture"
+            url: "https://nyetfuture.com"
           }
         ]}
       />

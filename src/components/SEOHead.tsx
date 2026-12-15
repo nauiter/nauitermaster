@@ -237,7 +237,7 @@ export const SEOHead = ({ forcedLanguage, pageType = 'home' }: SEOHeadProps) => 
             "https://github.com/nauiter",
             "https://instagram.com/nauiter.master",
             "https://facebook.com/nauiter.master",
-            "https://www.youtube.com/@nyetfuture"
+            "https://nyetfuture.com"
           ],
           "knowsAbout": currentLang === 'pt'
             ? ["Inteligência Artificial", "Arte Digital", "Prompt Engineering", "Automação com IA", "IA Criativa", "Educação em IA"]
@@ -352,7 +352,7 @@ export const SEOHead = ({ forcedLanguage, pageType = 'home' }: SEOHeadProps) => 
               "description": currentLang === 'pt'
                 ? "Canal de música dark/atmospheric criado com Suno AI para o público internacional de darkwave/coldwave/doomer/post-punk"
                 : "Dark/atmospheric music channel built with Suno AI for the international darkwave/coldwave/doomer/post-punk scene",
-              "url": "https://www.youtube.com/@nyetfuture",
+              "url": "https://nyetfuture.com",
               "creator": { "@type": "Person", "name": "Nauiter Master" }
             }
           ]

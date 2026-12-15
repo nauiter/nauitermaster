@@ -88,7 +88,7 @@ Every allowed crawler keeps `Disallow: /api/`, `/login`, `/fimo_admin`.
 - `src/components/SEOHead.tsx`: `FAQPage` expanded from 3 to 6 Q&A in both
   languages (who is Nauiter Master, prompt engineering, which AI tools,
   services offered, automation for creators, tech stack). `Person.sameAs` now
-  includes `https://www.youtube.com/@nyetfuture`. `BreadcrumbList`,
+  includes `https://nyetfuture.com`. `BreadcrumbList`,
   `Organization`, `CreativeWork` and `Service` (`priceRange: "$$"`) unchanged.
 - `public/sitemap.xml`: home PT/EN `lastmod` 2026-09-23; legal pages left at
   2026-02-26 because their content did not change.

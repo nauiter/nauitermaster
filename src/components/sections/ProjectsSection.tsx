@@ -109,7 +109,7 @@ export const ProjectsSection = () => {
       title: t.projects.nyetFuture.title,
       description: t.projects.nyetFuture.description,
       tools: t.projects.nyetFuture.tools,
-      url: "https://www.youtube.com/@nyetfuture",
+      url: "https://nyetfuture.com",
       category: t.projects.creativeUniverse,
       categoryColor: "text-[#7A5FFF]",
       tagClass: "bg-[#7A5FFF]/10 border-[#7A5FFF]/30 text-[#D8CDFF]",
