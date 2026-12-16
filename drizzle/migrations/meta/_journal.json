@@ -15,6 +15,13 @@
       "when": 1796213479671,
       "tag": "0001_restrict_internal_tables_to_admins",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797424660295,
+      "tag": "0002_create_contact_submissions",
+      "breakpoints": true
     }
   ]
 }

@@ -259,6 +259,13 @@ export interface Translations {
     bookCall: string;
     email: string;
     followMe: string;
+    form: {
+      eyebrow: string; title: string; description: string; name: string; email: string;
+      subject: string; message: string; send: string; sending: string; privacy: string;
+      success: string; saved: string; error: string; invalid: string; trap: string;
+      adminTitle: string; adminEmpty: string; adminError: string; loading: string;
+      notified: string; notNotified: string; previous: string; next: string;
+    };
   };
   // LGPD / Privacy Section
   lgpd: {
@@ -774,6 +781,20 @@ export const translations: Record<Language, Translations> = {
       bookCall: 'Book a Discovery Call',
       email: 'Email',
       followMe: 'Follow Me',
+      form: {
+        eyebrow: 'DIRECT CONTACT', title: 'Send a message',
+        description: 'Ideas, questions or collaborations — a direct line to Nauiter Master.',
+        name: 'Name', email: 'Email', subject: 'Subject (optional)', message: 'Message',
+        send: 'Send message', sending: 'Sending…',
+        privacy: 'Your message is stored privately and used only to reply. You will not be added to any mailing list.',
+        success: 'Message received. Thank you for getting in touch!',
+        saved: 'Message received and saved. Email notification is currently unavailable; you do not need to send it again.',
+        error: 'Your message could not be saved. Please try again.',
+        invalid: 'Check the required fields, email address and character limits.',
+        trap: 'Leave this field empty', adminTitle: 'Contact messages',
+        adminEmpty: 'No messages yet.', adminError: 'Could not load messages.', loading: 'Loading…',
+        notified: 'Owner notified', notNotified: 'Saved without email notification', previous: 'Previous', next: 'Next',
+      },
     },
     lgpd: {
       banner: {
@@ -1286,6 +1307,20 @@ export const translations: Record<Language, Translations> = {
       bookCall: 'Agendar uma Chamada',
       email: 'Email',
       followMe: 'Me Siga',
+      form: {
+        eyebrow: 'CONTATO DIRETO', title: 'Envie uma mensagem',
+        description: 'Ideias, dúvidas ou colaborações — um canal direto com Nauiter Master.',
+        name: 'Nome', email: 'Email', subject: 'Assunto (opcional)', message: 'Mensagem',
+        send: 'Enviar mensagem', sending: 'Enviando…',
+        privacy: 'Sua mensagem é armazenada de forma privada e usada apenas para responder. Você não será adicionado a nenhuma lista de divulgação.',
+        success: 'Mensagem recebida. Obrigado pelo contato!',
+        saved: 'Mensagem recebida e salva. A notificação por email está indisponível no momento; não é necessário enviar novamente.',
+        error: 'Não foi possível salvar sua mensagem. Tente novamente.',
+        invalid: 'Confira os campos obrigatórios, o email e os limites de caracteres.',
+        trap: 'Deixe este campo vazio', adminTitle: 'Mensagens de contato',
+        adminEmpty: 'Nenhuma mensagem por enquanto.', adminError: 'Não foi possível carregar as mensagens.', loading: 'Carregando…',
+        notified: 'Proprietário notificado', notNotified: 'Salva sem notificação por email', previous: 'Anterior', next: 'Próxima',
+      },
     },
     lgpd: {
       banner: {

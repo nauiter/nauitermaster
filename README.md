@@ -27,6 +27,14 @@ This project is an interactive **Single Page Application (SPA)** featuring:
 - Success notification when lead is captured
 - Multi-language support (PT/EN)
 
+### Contact form
+- PT/EN form inspired by Nyet Future: name, email, optional subject and message.
+- Privately stored in Lovable Cloud `contact_submissions`; visitors cannot read submissions.
+- `contact-submit` validates input, saves first and sends a Lovable owner notification to the project owner’s Lovable sign-in address, with reply-to set to the visitor.
+- No sender domain is required for this owner-only notification. Workspace hourly limits can prevent a notification; saved messages remain available.
+- View messages in `/fimo_admin` under Contact messages / Mensagens de contato, newest first with pagination.
+- No visitor confirmation email, marketing subscription or paid offer is added.
+
 ### Admin Panel (/fimo_admin)
 - **Dashboard**: Lead metrics, conversion rates, status breakdown
 - **Leads Management**: Search, filter, CSV export, conversation history

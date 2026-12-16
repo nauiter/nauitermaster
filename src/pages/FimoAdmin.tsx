@@ -9,7 +9,8 @@ import {
   Menu,
   X,
   Crown,
-  BarChart3
+  BarChart3,
+  Mail
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useAdmin } from "@/hooks/useAdmin";
@@ -19,7 +20,10 @@ import { LucyKnowledgeEditor } from "@/components/admin/LucyKnowledgeEditor";
 import { SettingsPanel } from "@/components/admin/SettingsPanel";
 import { AdminDashboard } from "@/components/admin/AdminDashboard";
 
-type TabId = "overview" | "mentorship" | "leads" | "knowledge" | "settings";
+import { ContactMessages } from "@/components/admin/ContactMessages";
+import { useLanguage } from "@/hooks/useLanguage";
+
+type TabId = "contact" | "overview" | "mentorship" | "leads" | "knowledge" | "settings";
 
 const tabs = [
   { id: "overview" as TabId, label: "Dashboard", icon: BarChart3 },
@@ -30,6 +34,7 @@ const tabs = [
 ];
 
 const FimoAdmin = () => {
+  const { t } = useLanguage();
   const [activeTab, setActiveTab] = useState<TabId>("overview");
   const [isSidebarOpen, setIsSidebarOpen] = useState(true);
   const { 
@@ -59,6 +64,8 @@ const FimoAdmin = () => {
 
   const renderContent = () => {
     switch (activeTab) {
+      case "contact":
+        return <ContactMessages />;
       case "overview":
         return <AdminDashboard leads={leads} />;
       case "mentorship":
@@ -112,7 +119,7 @@ const FimoAdmin = () => {
 
         {/* Navigation */}
         <nav className="flex-1 p-4 space-y-2">
-          {tabs.map((tab) => (
+          {[...tabs, { id: "contact" as TabId, label: t.contact.form.adminTitle, icon: Mail }].map((tab) => (
             <button
               key={tab.id}
               onClick={() => {

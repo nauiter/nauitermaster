@@ -14,6 +14,43 @@ export type Database = {
   }
   public: {
     Tables: {
+      contact_submissions: {
+        Row: {
+          created_at: string
+          email: string
+          id: string
+          is_spam: boolean
+          message: string
+          name: string
+          notification_sent: boolean
+          page_url: string
+          subject: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          email: string
+          id?: string
+          is_spam?: boolean
+          message: string
+          name: string
+          notification_sent?: boolean
+          page_url: string
+          subject?: string | null
+        }
+        Update: {
+          created_at?: string
+          email?: string
+          id?: string
+          is_spam?: boolean
+          message?: string
+          name?: string
+          notification_sent?: boolean
+          page_url?: string
+          subject?: string | null
+        }
+        Relationships: []
+      }
       lucy_conversations: {
         Row: {
           created_at: string

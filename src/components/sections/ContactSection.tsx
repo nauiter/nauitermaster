@@ -8,6 +8,8 @@ import { triggerMobileHaptic } from "@/lib/haptic";
 import { useRippleEffect } from "@/hooks/useRippleEffect";
 import { trackCTAClick, trackContactInteraction, trackSocialClick } from "@/lib/analytics";
 
+import { ContactForm } from "@/components/ContactForm";
+
 export const ContactSection = () => {
   const { t, language } = useLanguage();
   const isMobile = useIsMobile();
@@ -42,6 +44,8 @@ export const ContactSection = () => {
         transition={{ duration: 0.8 }}
         className="relative z-10"
       >
+        <ContactForm />
+
         {/* CTA Buttons */}
         <div className="mt-10 sm:mt-12 flex flex-wrap justify-center gap-3 sm:gap-4">
           <motion.a
