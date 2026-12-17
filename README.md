@@ -34,6 +34,8 @@ This project is an interactive **Single Page Application (SPA)** featuring:
 - No sender domain is required for this owner-only notification. Workspace hourly limits can prevent a notification; saved messages remain available.
 - View messages in `/fimo_admin` under Contact messages / Mensagens de contato, newest first with pagination.
 - No visitor confirmation email, marketing subscription or paid offer is added.
+- Verification (2026-12-17): 17 validation/feedback tests passed; PT/EN checked at 375px and 1280px; genuine submission returned `notified: true` and stored `notification_sent: true`. Test admin could read it; signed-out and non-admin visitors could not. The test message and temporary admin role were removed. Delivery to the inbox itself was not inspected; the function log tool returned no entries.
+- Run contact tests with `bunx vitest run --maxWorkers=2`.
 
 ### Admin Panel (/fimo_admin)
 - **Dashboard**: Lead metrics, conversion rates, status breakdown
